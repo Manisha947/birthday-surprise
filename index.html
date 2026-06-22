@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Surprise</title>
+  <link rel="stylesheet" href="style5.css" />
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader__ring"></div>
+    <div class="loader__text">Creating your surprise...</div>
+  </div>
+
+  <div class="page-wrapper hidden" id="pageWrapper">
+    <div class="floating-elements"></div>
+    <header class="hero" id="heroSection">
+      <div class="hero__badge">Birthday Surprise</div>
+      <h1 class="hero__title">Happy Birthday, My Best Friend KRISH!</h1>
+      <p class="hero__subtitle">A special page made just for you with love, lights, and memories.</p>
+      <button class="hero__button" id="startButton">Open the gift</button>
+    </header>
+
+    <main>
+      <section class="card section reveal active" id="messageSection">
+        <span class="section__label">Welcome</span>
+        <h2>Birthday Message</h2>
+        <p>Today is your day. May every moment be full of joy, every wish come true, and every memory become a shining story.</p>
+        <button class="section__next" data-target="typingSection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="typingSection">
+        <span class="section__label">Typing Effect</span>
+        <h2>Special Note</h2>
+        <p class="typing-text" id="typingText"></p>
+        <button class="section__next" data-target="gallerySection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="gallerySection">
+        <span class="section__label">Gallery</span>
+        <h2>Moments Together</h2>
+        <div class="gallery">
+          <div class="gallery__item item-one">
+            <div class="gallery__label">Meeting at the Jagran and wedding was the best moment.</div>
+          </div>
+          <div class="gallery__item item-two">
+           <div class="gallery__label">Late nights</div> 
+            <div class="gallery__label">Midnight Talks</div>
+          </div>
+          <div class="gallery__item item-three">
+            <div class="gallery__label">Dream Plans</div>
+          </div>
+        </div>
+        <button class="section__next" data-target="timelineSection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="timelineSection">
+        <span class="section__label">Timeline</span>
+        <h2>Memory Timeline</h2>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__date">2017</div>
+            <p>First day we met and started this awesome journey.</p>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__date">2021</div>
+            <p>umm, is saal hm jagran me mile the jo best moment tha. </p>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__date">2025</div>
+            <p>is saal ki memory mere liye sbse khash hai kyuki endl ek tu hi tha jisne meri feelings smjhi jb mera breakup ho gya tha.</p>
+          </div>
+        </div>
+        <button class="section__next" data-target="flipSection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="flipSection">
+        <span class="section__label">Flip Cards</span>
+        <h2>Favorite Memories</h2>
+        <div class="flip-grid">
+          <div class="flip-card">
+            <div class="flip-card__inner">
+             <div class="flip-card__front">US!</div> 
+              <div class="flip-card__back">jab hm sath hova vo sb momemts hi favorite hain.</div>
+            </div>
+          </div>
+          <div class="flip-card">
+            <div class="flip-card__inner">
+             <div class="flip-card__front">Late Nights</div> 
+              <div class="flip-card__back">Midnight talks, plans, and shared secrets.</div>
+            </div>
+          </div>
+          <div class="flip-card">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">Big Dreams</div>
+              <div class="flip-card__back">Cheering each other on every step of the way.</div>
+            </div>
+          </div>
+        </div>
+        <button class="section__next" data-target="countdownSection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="countdownSection">
+        <span class="section__label">Countdown</span>
+        <h2>Birthday Countdown</h2>
+        <div class="countdown" id="countdown">
+          <div><span id="days">00</span><small>Days</small></div>
+          <div><span id="hours">00</span><small>Hours</small></div>
+          <div><span id="minutes">00</span><small>Minutes</small></div>
+          <div><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+        <button class="section__next" data-target="giftSection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="giftSection">
+        <span class="section__label">Gift Box</span>
+        <h2>Magic Gift</h2>
+        <div class="gift" id="giftBox">
+          <div class="gift__lid"></div>
+          <div class="gift__base"></div>
+          <div class="gift__sparkle"></div>
+        </div>
+        <p class="gift__hint">Tap the gift to open it.</p>
+        <button class="section__next" data-target="fireworkSection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="fireworkSection">
+        <span class="section__label">Fireworks</span>
+        <h2>Firework Celebration</h2>
+        <div class="fireworks" id="fireworks"></div>
+        <button class="section__next" data-target="finalSection">Next</button>
+      </section>
+
+      <section class="card section reveal" id="finalSection">
+        <span class="section__label">Final Page</span>
+        <h2>Heartfelt Ending</h2>
+        <p>Every year with you is brighter, warmer, and more wonderful. Happy birthday, my best friend.</p>
+        <div class="final-glow">Keep shining.</div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script5.js"></script>
+</body>
+</html>
