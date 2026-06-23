@@ -8,7 +8,7 @@ const giftBox = document.getElementById('giftBox');
 const fireworksContainer = document.getElementById('fireworks');
 
 const typedMessage = 'Happy birthday to the brightest friend I know. Today is your day to shine and celebrate every dream you chase.';
-const birthdayDate = new Date('2026-12-31T00:00:00'); // Change this to your friend's actual birthday date
+const birthdayDate = new Date('2026-06-24T00:00:00'); // Change this to your friend's actual birthday date
 
 // Show loader, then reveal the page.
 window.addEventListener('load', () => {
